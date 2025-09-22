@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: python-sre-api-service
+  labels:
+    app: python-sre-api
+spec:
+  selector:
+    app: python-sre-api
+  ports:
+  - protocol: TCP
+    port: 80
+    targetPort: 8080
+  type: LoadBalancer
